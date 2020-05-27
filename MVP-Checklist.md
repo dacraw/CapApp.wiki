@@ -4,6 +4,7 @@
 * Users can manage their settings (personal info, bank info, investment info, theme, security)
 * Users MUSTS BE logged in to use site features (managing funds, investments, dashboard, search)
 3. Purchase/sell/trade investments (2D)
+* Users start with $10,000 to invest
 * Users may purchase other investments using cash
 * Users may sell their current investments 
 * Users may trade their current investments for others
