@@ -18,10 +18,11 @@
 * Graph of investment performance to-date (with time filters: d/w/m/3m/1y/all)
 * Customizable Stock watch widget 
 * Notifications widget (i.e. "begin funding new account")
-* Popular collections widget (tags of popular investments)
 * News widget (business/investment headlines)
-* Top movers widget  4 investments with highest percentage change, in real-time)
 6. Search Stocks (1D)
 * Logged in users can search stock tickers
-7. Production README (1D)
+7. Bonus:
+* Popular collections widget (tags of popular investments)
+* Top movers widget  4 investments with highest percentage change, in real-time)
+8. Production README (1D)
 
