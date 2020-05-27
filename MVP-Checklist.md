@@ -8,6 +8,7 @@
 * Users may purchase other investments using cash
 * Users may sell their current investments 
 * Users may trade their current investments for others
+* Users may view all information about a single investment before purchasing/selling
 4. Dashboard (3D)
 * Private dashboard only for logged in users
 * Dashboard nav offers multitude of user options (Free stocks/portfolio/cash/messages(with notification of unread msgs)/account)
