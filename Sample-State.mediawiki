@@ -8,10 +8,12 @@
     watchlist: {
       1: {
         symbol: "VOO",
+        graph_url: "www.thisIsAGraph.com",
         price: "4.99",
       },
       2: {
         symbol: "GOOG",
+        graph_url: "www.mainGoogle.com",
         price: "5.99", 
       }
     },
