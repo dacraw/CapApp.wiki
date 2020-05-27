@@ -1,0 +1,44 @@
+
+ { 
+  entities: {
+    users: {
+      id: 1,
+      username: "TestUser1",
+    },
+    watchlist: {
+      1: {
+        symbol: "VOO",
+        price: "4.99",
+      },
+      2: {
+        symbol: "GOOG",
+        price: "5.99", 
+      }
+    },
+    messages: {
+      1: {
+        header: "This is a header.",
+        content: "This is a message.",
+        link_url: "https//www.thisIsALink.com"
+      },
+    },
+    news: {
+      1: {
+        publisher: "Cap App Times",
+        hours_published: "8h",
+        title: "This is the top headline.",
+        description: "This description says much.",
+        image_url: "assets/images/larger_image.png",
+        link_url: "www.headlinenews.com",
+      },
+      2: {
+        publisher: "New York Times",
+        hours_published: "2h",
+        title: "This is a regular headline.",
+        stock_tickers: [1,5],
+        image_url: "assets/images/smaller_image.png",
+        link_url: "www.smallerheadline.com",
+      }
+    },
+   }
+ }
