@@ -57,7 +57,7 @@ The following routes will compose the main component:
     - `TradingWidgetHeaderComponent`
     - `TradingWidgetFormComponent`
     - `TradingWidgetWatchlistToggleComponent`
-### /messages
+### `/messages`
   - `MessagesComponent`
     - `MessageListComponent`
       - `MessageListItemComponent`
