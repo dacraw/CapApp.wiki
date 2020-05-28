@@ -7,9 +7,6 @@
 ### `session`
 - `POST /api/session` - Login user
 - `DELETE /api/session` - Logout user
-### `portfolios`
-- `GET api/portfolios/user_id` - Fetches user owned stocks
-- `POST api/portfolios/user_id/st
 ### `stocks`
 - `GET api/stocks` - display all stocks symbols
 ### `user_stocks`
