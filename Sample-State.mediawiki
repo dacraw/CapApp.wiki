@@ -4,6 +4,9 @@
     users: {
       id: 1,
       username: "TestUser1",
+      ownedStockIds: [1,5,7],
+      cashAvailable: 10000,
+      watchedStocks: [VOO, GOOG, PTY, IVV]
     },
     watchlist: {
       1: {
@@ -42,5 +45,30 @@
         link_url: "www.smallerheadline.com",
       }
     },
+    stocks: {
+      1: {
+        id: 1,
+        name: 'Netflix',
+        symbol: 'NFLX',
+        about: {
+          bio: 'This company provides quality entertainment.',
+          ceo: 'Wilmot Reed Hastings',
+          employees: 8888,
+          marketCap: '186.6B'
+        },
+        newsArticles: []
+        historicalPriceData: [500, 510, 600, 700, 1000]       
+    }
    }
+  session: {
+    currentUser: 25
+  },
+  ui: {
+    theme: dark,
+    loading: true
+  }
+  errors: {
+    session: ['password too short'],
+    investing: ['not enough funds to make that purchase', 'must enter number of stocks to buy']
+  }
  }
