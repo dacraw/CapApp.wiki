@@ -3,7 +3,6 @@ Components are organized as follows:
 ```
   Root
     App
-      NavBar
       (main component goes here)
 ```
 
@@ -11,6 +10,7 @@ Components are organized as follows:
 The following routes will compose the main component:
 ### `/`
   * `index`
+      - `NavBar`
       - `MainPromoComponent`
       - `SecondaryPromoComponent`
       - `FractionalSharesComponent`
@@ -29,6 +29,7 @@ The following routes will compose the main component:
 note: although both `/signup` and `/login` will have different components, they will utilize the same form components for demo'ing simplicity.
 
 ### `/dashboard`
+  - `NavBar`
   - `DashboardComponent`
   - `PerformanceComponent`
   - `SidebarComponent`
@@ -45,6 +46,7 @@ note: although both `/signup` and `/login` will have different components, they 
     - `NewsItemComponent`
 
 ### `/stocks/:stockSymbol`
+  - `NavBar
   - `StockShowComponent`
     - `PerformanceComponent`
     - `AboutComponent`
@@ -68,9 +70,11 @@ note: although both `/signup` and `/login` will have different components, they 
     - `TradingWidgetWatchlistToggleComponent`
 
 ### `/watchlist/:id`
+  ` `NavBar`
   - `Watch
 
 ### `/messages`
+  - `NavBar`
   - `MessagesComponent`
     - `MessageListComponent`
       - `MessageListItemComponent`
