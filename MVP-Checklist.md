@@ -24,5 +24,6 @@
 7. Bonus:
 * Popular collections widget (tags of popular investments)
 * Top movers widget  4 investments with highest percentage change, in real-time)
+* Users may customize their watchlist icon
 8. Production README (1D)
 
