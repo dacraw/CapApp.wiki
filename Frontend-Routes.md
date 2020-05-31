@@ -17,24 +17,33 @@ The following routes will compose the main component:
       - `FeaturesComponent`
       - `ProductsComponent`
       - `FooterComponent`
+
 ### `/signup`
   - `LogoComponent`
-  - `FormComponent`
+  - `SessionFormComponent`
   - `DisclaimerComponent`
   - `SidebarFeaturesComponent`
-- `/login`
+### `/login`
   - `ImageComponent`
-  - `FormComponent`
+  - `SessionFormComponent`
+note: although both `/signup` and `/login` will have different components, they will utilize the same form components for demo'ing simplicity.
+
 ### `/dashboard`
   - `DashboardComponent`
   - `PerformanceComponent`
+  - `SidebarComponent`
+    - `OwnedStocksIndexComponent`
+      - `OwnedStocksIndexHeaderComponent`
+      - `OwnedStocksIndexItemComponent`
+    - `WatchlistsIndexComponent`
+      - `WatchlistsHeaderComponent`
+        - `WatchlistFormComponent`
+      - `WatchlistsIndexItemComponent`
   - `NotificationsComponent`
     - `NotificationsItemComponent`
   - `NewsComponent`
     - `NewsItemComponent`
-  - `WatchlistComponent`
-    - `WatchlistHeaderComponent`
-    - `WatchlistItemComponent`
+
 ### `/stocks/:stockSymbol`
   - `StockShowComponent`
     - `PerformanceComponent`
@@ -57,6 +66,10 @@ The following routes will compose the main component:
     - `TradingWidgetHeaderComponent`
     - `TradingWidgetFormComponent`
     - `TradingWidgetWatchlistToggleComponent`
+
+### `/watchlist/:id`
+  - `Watch
+
 ### `/messages`
   - `MessagesComponent`
     - `MessageListComponent`
