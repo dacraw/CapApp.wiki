@@ -59,6 +59,7 @@
 | ---- | ---- | -    |
 | id | integer | primary key, not null |
 | user_id | integer | foreign key, not null |
+| title | string | not null |
 
 * index on `user_id`
 * `user_id` references `users`
