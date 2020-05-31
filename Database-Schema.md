@@ -54,6 +54,15 @@
 * `user_id` references `users`
 * `stock_id` references `stocks`
 
+### watchlists
+| column name | data type | details |
+| ---- | ---- | -    |
+| id | integer | primary key, not null |
+| user_id | integer | foreign key, not null |
+
+* index on `user_id`
+* `user_id` references `users`
+
 ### watched_stocks
 | column name | data type | details |
 | ---- | ---- | -    |
@@ -65,15 +74,6 @@
 * index on `stock_id`
 * `watchlist_id` references `watchlists`
 * `stock_id` references `stocks`
-
-### watchlists
-| column name | data type | details |
-| ---- | ---- | -    |
-| id | integer | primary key, not null |
-| user_id | integer | foreign key, not null |
-
-* index on `user_id`
-* `user_id` references `users`
 
 ### messages
 | column name | data type | details |
