@@ -20,13 +20,12 @@ The following routes will compose the main component:
 
 ### `/signup`
   - `LogoComponent`
-  - `SessionFormComponent`
+  - `SignupFormComponent`
   - `DisclaimerComponent`
   - `SidebarFeaturesComponent`
 ### `/login`
   - `ImageComponent`
-  - `SessionFormComponent`
-note: although both `/signup` and `/login` will have different components, they will utilize the same form components for demo'ing simplicity.
+  - `LoginFormComponent`
 
 ### `/dashboard`
   - `NavBar`
