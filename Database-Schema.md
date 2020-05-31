@@ -58,12 +58,22 @@
 | column name | data type | details |
 | ---- | ---- | -    |
 | id | integer | primary key, not null |
-| user_id | integer | foreign key, not null |
 | stock_id | integer | foreign key, not null |
+| watchlist_id | integer | foreign key, not null |
 
-* index on `[:user_id, :stock_id], unique: true`
-* `user_id` references `users`
+* index on `watchlist_id`
+* index on `stock_id`
+* `watchlist_id` references `watchlists`
 * `stock_id` references `stocks`
+
+### watchlists
+| column name | data type | details |
+| ---- | ---- | -    |
+| id | integer | primary key, not null |
+| user_id | integer | foreign key, not null |
+
+* index on `user_id`
+* `user_id` references `users`
 
 ### messages
 | column name | data type | details |
