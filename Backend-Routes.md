@@ -14,9 +14,13 @@
 - `POST api/users/:id/user_stocks` - purchase a stock
 - `DELETE api/users/:id/user_stocks/:stock_symbol` - COMPLETELY sell or trade a stock
 - `PATCH api/users/:id/user_stocks/:stock_symbol` - PARTIALLY sell or trade a stock
-### `watched_stocks`
-- `GET api/watched_stocks/:user_id` - display a user's watchlist
-- `PATCH api/watched_stocks/:user_id` - update a user's watchlist 
+### `watchlists`
+note: user must be logged in for the following
+- `GET api/watchlists` - display all watchlists 
+- `POST api/watchlists` - create a new watchlist 
+- `GET api/watchlists/:id` - show the selected watchlist 
+- `DELETE api/watchlists/:id` - delete a watchlist (only if user is the author)
+- `PATCH api/watchlists/:id` - update a watchlist (only if user is the author)
 ### `user_messages`
 - `GET api/users/:id/messages` - retrieve user's messages
 - `DELETE api/users/:id/messages/:message_id` - delete a user's message
