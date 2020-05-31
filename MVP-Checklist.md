@@ -1,7 +1,7 @@
 1. Hosting on Heroku
 2. New user account creation, login & management (2D)
 * Users can signup, login, logout
-* Users can manage their settings (personal info, bank info, investment info, theme, security)
+* Users can manage their theme
 * Users MUSTS BE logged in to use site features (managing funds, investments, dashboard, search)
 3. Purchase/sell/trade investments (2D)
 * Users start with $10,000 to invest
