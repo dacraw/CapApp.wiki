@@ -19,7 +19,8 @@
 5. Search Stocks (1D)
 * Logged in users can search stock tickers
 6. Watchlist (1D)
-* Users can add stocks to watch to their dashboard list
+* Users can create watchlists from their dashboard sidebar
+* Users can add/remove stocks from their watchlists
 7. Bonus:
 * Popular collections widget (tags of popular investments)
 * Top movers widget  4 investments with highest percentage change, in real-time)
