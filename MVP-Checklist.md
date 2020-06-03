@@ -1,7 +1,6 @@
 1. Hosting on Heroku
 2. New user account creation, login & management (2D)
 * Users can signup, login, logout
-* Users can manage their theme
 * Users MUSTS BE logged in to use site features (managing funds, investments, dashboard, search)
 * Demo login feature
 3. Purchase/sell/trade investments (2D)
@@ -17,6 +16,7 @@
 * Customizable Stock watch widget 
 * Notifications widget (i.e. "begin funding new account")
 * News widget (business/investment headlines)
+* Users can manage their theme
 5. Search Stocks (1D)
 * Logged in users can search stock tickers
 6. Watchlist (1D)
