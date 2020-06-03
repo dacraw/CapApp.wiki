@@ -3,6 +3,7 @@
 * Users can signup, login, logout
 * Users can manage their theme
 * Users MUSTS BE logged in to use site features (managing funds, investments, dashboard, search)
+* Demo login feature
 3. Purchase/sell/trade investments (2D)
 * Users start with $10,000 to invest
 * Users may purchase other investments using cash
