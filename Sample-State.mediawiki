@@ -4,7 +4,7 @@
     users: {
       id: 1,
       username: "TestUser1",
-      ownedStockIds: [1,5,7],
+      portfolio_id: 1,
       cashAvailable: 10000,
       watchedStocks: [VOO, GOOG, PTY, IVV]
     },
