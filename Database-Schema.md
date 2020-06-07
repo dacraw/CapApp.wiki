@@ -50,8 +50,8 @@
 | created_at | datetime | not null|
 | updated_at | datetime | not null |
 
-* index on `[:user_id, :stock_id], unique: true`
-* `user_id` references `users`
+* index on `[:portofolio_id, :stock_id], unique: true`
+* `portfolio_id` references `portfolios`
 * `stock_id` references `stocks`
 
 ### watchlists
