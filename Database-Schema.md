@@ -9,6 +9,7 @@
 | pw_digest | string | not null |
 | session_token | string | indexed, unique, not null
 | theme | string | not null
+| cash_available | float | not null
 | created_at | datetime | not null|
 | updated_at | datetime | not null |
 
@@ -21,12 +22,14 @@
 | ---- | ---- | -    |
 | id | integer | primary key, not null |
 | user_id | integer | foreign key, indexed, not null, unique |
-| cash_available | float | not null |
+| symbol | float | not null | foreign key, indexed, not null |
+| num_shares | float | not null
 | created_at | datetime | not null|
 | updated_at | datetime | not null |
 
-* index on `user_id, unique: true`
+* index on `[:user_id, :symbol], unique: true`
 * `user_id` references `users`
+* `symbol` references `stocks`
 
 ### stocks
 
@@ -38,21 +41,6 @@
 | updated_at | datetime | not null |
 
 * index on `symbol`
-
-### user_stocks
-
-| column name | data type | details |
-| ---- | ---- | -    |
-| id | integer | primary key, not null |
-| portfolio_id | integer | foreign key, indexed, not null |
-| stock_id | integer | foreign key, indexed, not null |
-| num_shares | float | not null |
-| created_at | datetime | not null|
-| updated_at | datetime | not null |
-
-* index on `[:portofolio_id, :stock_id], unique: true`
-* `portfolio_id` references `portfolios`
-* `stock_id` references `stocks`
 
 ### watchlists
 | column name | data type | details |
