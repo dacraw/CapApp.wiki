@@ -36,11 +36,13 @@
 | column name | data type | details |
 | ---- | ---- | -    |
 | id | integer | primary key, not null |
-| symbol | string | indexed, unique, not null 
+| symbol | string | indexed, unique, not null |
+| company | string | 
 | created_at | datetime | not null|
 | updated_at | datetime | not null |
 
 * index on `symbol`
+* `symbol` references `stocks`
 
 ### watchlists
 | column name | data type | details |
